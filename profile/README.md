@@ -1,26 +1,18 @@
 # MayuuniX
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mayuujay/mayuujay/main/assets/mayuu-corporate-portrait.png" width="340" alt="Mayuu, creator of MayuuniX">
-</p>
+**Independent software development. Practical computing. African innovation.**
 
-<p align="center">
-  <strong>Independent software development. Practical computing. African innovation.</strong>
-</p>
+MayuuniX is an independent software development ecosystem created and maintained by [Mayuu (Fidelis Chikwata)](https://github.com/mayuujay).
 
-**MayuuniX** is an independent software development ecosystem created and maintained by **[Mayuu (Fidelis Chikwata)](https://github.com/mayuujay)**.
+We build applications, system utilities, libraries and computing tools for practical needs and real hardware.
 
-We build applications, system utilities, libraries, and computing tools for practical needs and real hardware.
+Our work emphasizes Africa, older computers, low-end hardware, local control and software that can operate without unnecessary cloud dependencies.
 
-Our work places particular emphasis on Africa, older computers, low-end hardware, local control, and software that can operate without unnecessary cloud dependencies.
-
-## Our engineering direction
-
-We value:
+## Engineering direction
 
 - C programming and Unix-style software design.
 - Systems development close to the hardware.
-- Efficient use of CPU, RAM, and storage.
+- Efficient CPU, RAM and storage use.
 - Native applications and transparent system behaviour.
 - Offline operation and local-first computing.
 - Independent development and maintainable software.
@@ -28,42 +20,47 @@ We value:
 
 ## Build apps by rules, not by code
 
-We believe an application should begin with a clear purpose.
-
-We do not create repositories merely to increase numbers or publish copies of existing applications without a meaningful reason.
-
 Each project should have a defined responsibility and solve a real problem.
-
-Our approach is straightforward:
 
 **One thing at a time. Build it with purpose. Test it on real hardware. Do it properly.**
 
-## Projects
+## Public projects
+
+### System and hardware tools
 
 | Project | Description |
 |---|---|
 | [YuuFan](https://github.com/MayuuniX/yuufan) | Native Linux thermal and fan controller |
 | [YuuCPU](https://github.com/MayuuniX/yuucpu) | Native Linux CPU controller |
-| [YuuCPP](https://github.com/MayuuniX/yuucpp) | Native CPU tensor library |
+| [Bellows](https://github.com/MayuuniX/bellows) | Linux thermal and CPU control |
+| [MXUTI](https://github.com/MayuuniX/mxuti) | MayuuniX utility project |
+
+### Development and engineering
+
+| Project | Description |
+|---|---|
 | [MVCS](https://github.com/MayuuniX/mvcs) | MayuuniX version control |
-| [Bellows](https://github.com/MayuuniX/bellows) | Native Linux thermal and CPU control |
+| [Universal Forge](https://github.com/MayuuniX/universal-forge) | Software build and repository tooling |
+| [Universal Analyzer](https://github.com/MayuuniX/universal-analyzer) | Project and system analysis tooling |
+| [ForkExtractor](https://github.com/MayuuniX/forkextractor) | Repository and source extraction tool |
+| [YuuCPP](https://github.com/MayuuniX/yuucpp) | Native C++ computing project |
+
+### AI, data and applications
+
+| Project | Description |
+|---|---|
 | [AI Data Forge](https://github.com/MayuuniX/AI-Data-Forge) | Offline desktop application for local AI data preparation |
 | [PCTM](https://github.com/MayuuniX/PCTM) | Local AI training focused on low-end computers |
 | [FieldHarvester](https://github.com/MayuuniX/FieldHarvester) | MayuuniX application project |
+| [JokeApp](https://github.com/MayuuniX/jokeapp) | MayuuniX desktop application |
 
-Each repository contains its own project information, source, and available releases.
+This is the public GitHub repository catalogue, not a count of every application developed locally. More MayuuniX work is maintained outside the public GitHub organization.
 
 ## About the creator
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mayuujay/mayuujay/main/assets/mayuu-innovates-africa.png" width="340" alt="Mayuu — Innovate, Compute, Empower Africa">
-</p>
+[Mayuu](https://github.com/mayuujay), also known as Fidelis Chikwata, is the independent developer behind MayuuniX.
 
-**Mayuu**, also known as Fidelis Chikwata, is the independent developer behind MayuuniX.
-
-His work focuses on C, Unix-style engineering, practical computing, and software designed with real hardware limitations in mind.
-
-Read more: [About Mayuu](https://github.com/mayuujay).
+His work focuses on C, Unix-style engineering, practical computing and software designed with real hardware limitations in mind.
 
 ---
 
